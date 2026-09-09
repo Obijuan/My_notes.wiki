@@ -3,6 +3,11 @@
 
 Pruebas en aula L3203
 
+* ✅Entro en mi cuenta perfectamente 
+* ✅Rars funciona
+* ✅Aula virtual funciona
+* ❌VNC
+
 El puerto de vnc está cerrado
 
 ```bash
