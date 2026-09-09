@@ -1,0 +1,36 @@
+
+# 2026-Sep-09
+
+Pruebas en aula L3203
+
+El puerto de vnc está cerrado
+
+```bash
+obijuan@f-l3203-pc00:~$ nmap -p 5900-5904 212.128.254.128
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-09-09 09:22 CEST
+Nmap scan report for f-l3203-pc00.aulas.eif.urjc.es (212.128.254.128)
+Host is up (0.000069s latency).
+
+PORT     STATE  SERVICE
+5900/tcp closed vnc
+5901/tcp closed vnc-1
+5902/tcp closed vnc-2
+5903/tcp closed vnc-3
+5904/tcp closed ag-swim
+
+Nmap done: 1 IP address (1 host up) scanned in 0.03 seconds
+obijuan@f-l3203-pc00:~$
+```
+Solo hay abiertos 2
+
+```bash
+obijuan@f-l3203-pc00:~$ nmap -F 212.128.254.128
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-09-09 09:22 CEST
+Nmap scan report for f-l3203-pc00.aulas.eif.urjc.es (212.128.254.128)
+Host is up (0.00014s latency).
+Not shown: 98 closed tcp ports (conn-refused)
+PORT    STATE SERVICE
+22/tcp  open  ssh
+111/tcp open  rpcbind
+```
+
