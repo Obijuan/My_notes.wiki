@@ -38,4 +38,18 @@ PORT    STATE SERVICE
 22/tcp  open  ssh
 111/tcp open  rpcbind
 ```
+# 2026-09-23
+
+TODO:
+- Crear Blog: repo github
+- Instalar zola
+- Crear primera entrada:
+  - blog con zola...
+- Añadir enlace a blog antiguo y noticias antiguas
+- Añadir enlace a videoblog
+- Añadir url blog en obijuan.github.io
+- Otra entrada: motor fisico mujoco
+- Entrada: movimiento PP en mujoco
+  - Subir video a Youtube (privado)
+
 
