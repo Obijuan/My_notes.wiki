@@ -2,7 +2,7 @@
 
 ## Jornadas profesionales en la URJC
 
-* [Horario profesores](https://github.com/Obijuan/My_notes/blob/main/2026-09-24/20260922-profes.pdf)  
+* [Horario profesores](https://github.com/Obijuan/My_notes/blob/main/2026-09-24/20260922-profes.pdf?raw=true)  
 
 
 # 2026-Sep-23
