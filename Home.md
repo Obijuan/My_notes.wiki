@@ -1,3 +1,9 @@
+# 2026-Sep-24
+
+## Jornadas profesionales en la URJC
+
+* [Horario profesores](https://github.com/Obijuan/My_notes/blob/main/2026-09-24/20260922-profes.pdf)  
+
 
 # 2026-Sep-23
 
