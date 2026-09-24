@@ -3,6 +3,7 @@
 ## Jornadas profesionales en la URJC
 
 * [Horario profesores](https://github.com/Obijuan/My_notes/blob/main/2026-09-24/20260922-profes.pdf?raw=true)  
+* [Programa Teleco](https://github.com/Obijuan/My_notes/blob/main/2026-09-24/jcp26-teleco-robosoft-cienciadatos.pdf)  
 
 
 # 2026-Sep-23
