@@ -6,6 +6,7 @@
 - [ ] Enteada sobre Mujoco
 - [ ] Entrada sobre Zen
 - [ ] Subir vídeo PP a youtube
+- [ ] Poner post con enlaces a blog antiguo, videoblog y noticias antiguas
 
 ## Mujoco
 - [ ] Ejemplo visagra actuada
