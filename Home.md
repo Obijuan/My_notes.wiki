@@ -3,7 +3,7 @@
 ## Blog
 - [x] Primera entrada blog: zola y tema terminal
 - [x] Poner post con enlaces a blog antiguo, videoblog y noticias antiguas
-- [ ] Entrada sobre Jornadas profesionales URJC
+- [x] Entrada sobre Jornadas profesionales URJC
 - [ ] Entrada sobre Mujoco
 - [ ] Entrada sobre Zen
 - [ ] Subir vídeo PP a youtube
