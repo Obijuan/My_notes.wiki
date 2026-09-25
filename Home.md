@@ -1,12 +1,12 @@
 # 2026-Sep-25
 
 ## Blog
-- [ ] Primera entrada blog: zola y tema terminal
+- [x] Primera entrada blog: zola y tema terminal
+- [x] Poner post con enlaces a blog antiguo, videoblog y noticias antiguas
 - [ ] Entrada sobre Jornadas profesionales URJC
-- [ ] Enteada sobre Mujoco
+- [ ] Entrada sobre Mujoco
 - [ ] Entrada sobre Zen
 - [ ] Subir vídeo PP a youtube
-- [ ] Poner post con enlaces a blog antiguo, videoblog y noticias antiguas
 
 ## Mujoco
 - [ ] Ejemplo visagra actuada
