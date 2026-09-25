@@ -13,7 +13,8 @@
 - [ ] Primer modulo plano, en configuración P
 - [ ] Primer ejemplo programación: caja en caida libre (sin interfaz gráfica)
 
-
+## Otros
+- [ ] Empezar Learn‐math-python LOG. Un log para aprender matematicas usando python: Dibujo de funciones, interpolaciones...
 
 # 2026-Sep-24
 
