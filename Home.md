@@ -1,3 +1,13 @@
+# 2026-Sep-25
+
+## Blog
+- [ ] Primera entrada blog: zola y tema terminal
+- [ ] Entrada sobre Jornadas profesionales URJC
+- [ ] Enteada sobre Mujoco
+- [ ] Entrada sobre Zen
+- [ ] Subir vídeo PP a youtube
+
+
 # 2026-Sep-24
 
 ## Jornadas profesionales en la URJC
