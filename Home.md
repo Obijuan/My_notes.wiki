@@ -7,6 +7,13 @@
 - [ ] Entrada sobre Zen
 - [ ] Subir vídeo PP a youtube
 
+## Mujoco
+- [ ] Ejemplo visagra actuada
+- [ ] Primer unimod vertical con cajas
+- [ ] Primer modulo plano, en configuración P
+- [ ] Primer ejemplo programación: caja en caida libre (sin interfaz gráfica)
+
+
 
 # 2026-Sep-24
 
