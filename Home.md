@@ -5,8 +5,8 @@
 - [x] Poner post con enlaces a blog antiguo, videoblog y noticias antiguas
 - [x] Entrada sobre Jornadas profesionales URJC
 - [x] Entrada sobre Mujoco
-- [ ] Entrada sobre Zen
-- [ ] Subir vídeo PP a youtube
+- [x] Entrada sobre Zen
+- [x] Subir vídeo PP a youtube
 
 ## Mujoco
 - [ ] Ejemplo visagra actuada
