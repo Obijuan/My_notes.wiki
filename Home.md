@@ -6,6 +6,7 @@
 - [ ] Modificar texto de los enlaces del html a la wiki (dice "nueva página skypic")
 - [ ] Sheila: diseíada -> diseñada
 - [ ] Sheila: microbática -> Microbótica
+- [ ] Wiki: Libro 6811. Sin formatear
 
 
 
