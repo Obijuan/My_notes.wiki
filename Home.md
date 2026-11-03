@@ -5,6 +5,7 @@
 - [ ] Migrar mi pagina personal HTML. Se ve pequeña en el movil
 - [ ] Modificar texto de los enlaces del html a la wiki (dice "nueva página skypic")
 - [ ] Sheila: diseíada -> diseñada
+- [ ] Sheila: microbática -> Microbótica
 
 
 
