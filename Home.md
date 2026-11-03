@@ -11,6 +11,7 @@
 - [ ] PCT-LED: Carácter con codificación antigua
 - [ ] Servidor eco (stargate): Enlace a Obijuan home roto
 - [ ] wiki: Freeleds sin formatear
+- [ ] BT6811: Enlace a web de andrés incorrecto
 
 
 
