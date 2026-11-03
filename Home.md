@@ -10,6 +10,7 @@
 - [ ] Wiki: Libro 6811. Sin formatear
 - [ ] PCT-LED: Carácter con codificación antigua
 - [ ] Servidor eco (stargate): Enlace a Obijuan home roto
+- [ ] wiki: Freeleds sin formatear
 
 
 
