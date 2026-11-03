@@ -8,6 +8,7 @@
 - [ ] Sheila: microbática -> Microbótica
 - [ ] CT6811: Esquemótico->Esquemático
 - [ ] Wiki: Libro 6811. Sin formatear
+- [ ] PCT-LED: Carácter con codificación antigua
 
 
 
