@@ -1,3 +1,12 @@
+# TODO
+
+## Iearobitics-site
+
+- [ ] Migrar mi pagina personal HTML. Se ve pequeña en el movil
+- [ ] Modificar texto de los enlaces del html a la wiki (dice "nueva página skypic")
+
+
+
 # 2026-Sep-25
 
 ## Blog
