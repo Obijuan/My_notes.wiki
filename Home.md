@@ -1,17 +1,5 @@
 # TODO
 
-## Iearobitics-site
-
-- [ ] Migrar mi pagina personal HTML. Se ve pequeña en el movil
-- [ ] Modificar texto de los enlaces del html a la wiki (dice "nueva página skypic")
-- [ ] Sheila: diseíada -> diseñada
-- [ ] Sheila: microbática -> Microbótica
-- [ ] CT6811: Esquemótico->Esquemático
-- [ ] Wiki: Libro 6811. Sin formatear
-- [ ] PCT-LED: Carácter con codificación antigua
-- [ ] Servidor eco (stargate): Enlace a Obijuan home roto
-- [ ] wiki: Freeleds sin formatear
-- [ ] BT6811: Enlace a web de andrés incorrecto
 
 
 
