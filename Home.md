@@ -1,6 +1,10 @@
 # TODO
 
-
+* BCDstr: nombre para indicar un numero formado por dígitos BCD donde cada uno ocupa 1 byte. Así, el número 203 se codifica en BCDstr como una lista de 3 bytes más uno adicional para indicar el final: 0x02, 0x00, 0x03, ox10
+* sprint_bcdstr(cad, bcd) --> Imprimir cadena BCD en cadena destino
+* Bin2BCDstr(num, tam)
+* Bin2_to_BCDstr(num): Convertir un numero binarii de 2 bits a cadena BCD
+* Bin4_to_BCDstr
 
 
 # 2026-Sep-25
