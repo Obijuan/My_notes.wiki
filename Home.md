@@ -1,7 +1,3 @@
-# IA y agentes
-
-* https://github.com/github/spec-kit
-Spec-kit: flujo para trabajar con agentes en IA
 
 # TODO
 
