@@ -1,3 +1,8 @@
+# IA y agentes
+
+* https://github.com/github/spec-kit
+Spec-kit: flujo para trabajar con agentes en IA
+
 # TODO
 
 * BCDstr: nombre para indicar un numero formado por dígitos BCD donde cada uno ocupa 1 byte. Así, el número 203 se codifica en BCDstr como una lista de 3 bytes más uno adicional para indicar el final: 0x02, 0x00, 0x03, ox10
