@@ -1,3 +1,12 @@
+# Lunes, 30-nov-2026
+
+* Cursos IA:
+
+https://cs50.harvard.edu/ai/weeks/
+
+* 
+
+
 
 # TODO
 
