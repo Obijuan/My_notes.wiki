@@ -6,6 +6,9 @@ https://cs50.harvard.edu/ai/weeks/
 
 * https://see.stanford.edu/Course/CS229
 
+* TODO
+* Iearobotics: Categoria. Arreglar probando servos
+
 
 
 # TODO
