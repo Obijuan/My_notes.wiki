@@ -4,7 +4,7 @@
 
 https://cs50.harvard.edu/ai/weeks/
 
-* 
+* https://see.stanford.edu/Course/CS229
 
 
 
