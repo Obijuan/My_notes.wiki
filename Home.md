@@ -16,14 +16,6 @@
 
 # 2026-Sep-25
 
-## Blog
-- [x] Primera entrada blog: zola y tema terminal
-- [x] Poner post con enlaces a blog antiguo, videoblog y noticias antiguas
-- [x] Entrada sobre Jornadas profesionales URJC
-- [x] Entrada sobre Mujoco
-- [x] Entrada sobre Zen
-- [x] Subir vídeo PP a youtube
-
 ## Mujoco
 - [ ] Ejemplo visagra actuada
 - [ ] Primer unimod vertical con cajas
