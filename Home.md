@@ -1,16 +1,9 @@
 # Lunes, 30-nov-2026
 
-* Cursos IA:
+## Cursos IA:
 
-https://cs50.harvard.edu/ai/weeks/
-
+* https://cs50.harvard.edu/ai/weeks/
 * https://see.stanford.edu/Course/CS229
-
-* TODO
-* Revisar página picbootloader: https://obijuan.github.io/iearobotics-site/wiki/PIC_Bootloader.html
-  - No parece una wiki desde el móvil. Hay algo que no está bien...
-
-
 
 # TODO
 
