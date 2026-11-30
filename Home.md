@@ -9,6 +9,8 @@ https://cs50.harvard.edu/ai/weeks/
 * TODO
 * Iearobotics: Categoria. Arreglar probando servos
 * La foto felicitando al nuevo doctor no se ve en el móvil: https://obijuan.github.io/iearobotics-site/wiki/2008-11-21_Bitacora_Lectura_Tesis.html
+* Revisar página picbootloader: https://obijuan.github.io/iearobotics-site/wiki/PIC_Bootloader.html
+  - No parece una wiki desde el móvil. Hay algo que no está bien...
 
 
 
